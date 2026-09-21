@@ -1,0 +1,28 @@
+# API keys — never upload credentials
+.env
+
+# Corpus data, checkpoints, vector index, and the HuggingFace model weight
+# cache (MiniLM embeddings) all live under corpora/ -- large binary/data
+# files, not meant for GitHub. They live in the HuggingFace Hub dataset
+# (AlbertoSPJ/lacunai-ev-omv-corpus) and are downloaded automatically on
+# first run via corpus_registry.ensure_corpus_downloaded() -- cloning this
+# repo and running `streamlit run app.py` fetches them, no manual PubMed
+# re-fetch needed. The embed cache itself regenerates on first run too.
+corpora/
+
+# Python cache — generated automatically
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Presentation screenshots/assets -- not part of the codebase
+images/
+
+# Personal development notebook -- working notes, not part of the
+# public-facing project; README.md has the actual run instructions
+LacunAI_setup_en.ipynb

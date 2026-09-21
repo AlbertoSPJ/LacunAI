@@ -1,0 +1,33 @@
+# Core
+streamlit==1.41.0
+python-dotenv==1.0.0
+
+# LlamaIndex
+llama-index-core==0.14.15
+llama-index-llms-groq==0.5.0
+llama-index-embeddings-huggingface==0.6.1
+llama-index-vector-stores-faiss
+
+# Vector search
+faiss-cpu
+
+# Embeddings & LLM support
+sentence-transformers==2.7.0
+transformers==4.57.6
+torch==2.6.0
+huggingface_hub==0.36.2
+tokenizers==0.22.2
+
+# Data
+pandas==2.3.3
+numpy==2.3.5
+
+# Visualization (Literature Landscape tab)
+matplotlib==3.10.6
+seaborn==0.13.2
+networkx==3.5
+
+# NOTE: biopython is deliberately NOT included -- it's only needed by
+# corpus_builder.py (fetching from PubMed), which the deployed app never
+# runs. The corpus and index are pre-built and downloaded from HF Hub on
+# cold start (see corpus_registry.ensure_corpus_downloaded).
