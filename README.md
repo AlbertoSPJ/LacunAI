@@ -9,6 +9,9 @@ quantitative knowledge-gap detection layer.
 
 Presented at the D-A-CH EV Meeting 2026 (Uniklinikum Erlangen).
 
+The same pipeline has also been applied to a second topic, the microbial degradation
+of a polyurethane-derived aromatic amine: see the [PATCH pilot](pilot/README.md).
+
 ---
 
 ## 🌿 Live Demo
