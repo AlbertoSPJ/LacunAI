@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-02",
+  "model": "openai/gpt-oss-120b",
+  "reasoning_effort": "low",
+  "embed_config": "minilm_tuned",
+  "top_k": 10,
+  "answers": [
+    {
+      "id": "Q1",
+      "question": "Which microorganisms have been reported to degrade or transform toluenediamine (TDA) isomers, and what evidence is given for each?",
+      "answer": "**Microorganism reported to degrade or transform TDA isomers**\n\n| Microorganism | TDA isomer(s) affected | Evidence reported in the literature |\n|---------------|-----------------------|--------------------------------------|\n| *Aspergillus nidulans* (soil isolate from a polyurethane‑foam dumping site) | 2,4‑TDA | The authors describe their own research experience in which this fungal isolate was used to biodegrade 2,4‑TDA; the degradation was discussed in the context of a review of TDA and TDI monitoring in workers (PMID 11783783). |\n\n**What is not reported in the provided context**\n\n- No other bacterial or fungal species are mentioned as being capable of degrading or transforming any TDA isomer.\n- No enzymatic, genetic, or mechanistic details (e.g., specific enzymes, genes, metabolic pathways) are provided for the *A. nidulans* degradation of 2,4‑TDA.",
+      "sources": [
+        {
+          "pmid": "35386221",
+          "journal": "Computational toxicology (Amsterdam, Netherlands)",
+          "year": "2022"
+        },
+        {
+          "pmid": "12400919",
+          "journal": "Journal of environmental monitoring : JEM",
+          "year": "2002"
+        },
+        {
+          "pmid": "8173666",
+          "journal": "Journal of chromatography. A",
+          "year": "1994"
+        },
+        {
+          "pmid": "11783783",
+          "journal": "Analytical sciences : the international journal of the Japan Society for Analytical Chemistry",
+          "year": "2001"
+        },
+        {
+          "pmid": "1848348",
+          "journal": "MMWR. Morbidity and mortality weekly report",
+          "year": "1991"
+        },
+        {
+          "pmid": "17728315",
+          "journal": "Occupational medicine (Oxford, England)",
+          "year": "2007"
+        },
+        {
+          "pmid": "16707328",
+          "journal": "Drug and chemical toxicology",
+          "year": "2006"
+        },
+        {
+          "pmid": "9134763",
+          "journal": "Journal of industrial microbiology & biotechnology",
+          "year": "1997"
+        },
+        {
+          "pmid": "9260112",
+          "journal": "Journal of biomedical materials research",
+          "year": "1997"
+        },
+        {
+          "pmid": "15918038",
+          "journal": "International archives of occupational and environmental health",
+          "year": "2005"
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "question": "Which enzymes or genes have been reported for the degradation of TDA?",
+      "answer": "**Enzymes reported**\n\n* **Extracellular hydrolases (including esterase activity)** – identified in the outer‑membrane‑vesicle (OMV) fraction of *Pseudomonas capeferrum* TDA1 grown on a polyurethane oligomer and implicated in the extracellular degradation of 2,4‑diaminotoluene (TDA) (PMID 35177693).  \n\n**Genes reported**\n\n* No specific genes encoding TDA‑degrading enzymes are mentioned in the supplied references.  \n\n**Other observations**\n\n* *Aspergillus nidulans* isolated from a polyurethane‑foam dumping site has been reported to biodegrade 2,4‑TDA, but the study does not name the enzymes or genes involved (PMID 11783783).  \n\nThus, within the provided context the only enzymatic activities linked to TDA degradation are extracellular hydrolases/esterases from *P. capeferrum* TDA1 (PMID 35177693); no individual genes are identified.",
+      "sources": [
+        {
+          "pmid": "7979960",
+          "journal": "Archives of toxicology",
+          "year": "1994"
+        },
+        {
+          "pmid": "9069099",
+          "journal": "The Analyst",
+          "year": "1997"
+        },
+        {
+          "pmid": "9260112",
+          "journal": "Journal of biomedical materials research",
+          "year": "1997"
+        },
+        {
+          "pmid": "7618164",
+          "journal": "Toxicology letters",
+          "year": "1995"
+        },
+        {
+          "pmid": "11783783",
+          "journal": "Analytical sciences : the international journal of the Japan Society for Analytical Chemistry",
+          "year": "2001"
+        },
+        {
+          "pmid": "35177693",
+          "journal": "Scientific reports",
+          "year": "2022"
+        },
+        {
+          "pmid": "22634710",
+          "journal": "Mutation research",
+          "year": "2012"
+        },
+        {
+          "pmid": "8777457",
+          "journal": "Occupational and environmental medicine",
+          "year": "1996"
+        },
+        {
+          "pmid": "1848348",
+          "journal": "MMWR. Morbidity and mortality weekly report",
+          "year": "1991"
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "question": "What is known about the first steps of TDA degradation, including the intermediates formed?",
+      "answer": "The provided references do not contain any information on the microbial degradation of toluene‑2,4‑diamine (TDA), nor on the initial enzymatic steps or intermediate metabolites that are formed during such a process. All cited studies focus on TDA as a human exposure biomarker, its conjugation and elimination in plasma and urine, its occurrence in environmental samples, or its toxicological relevance, but none describe microbial catabolism of TDA. Consequently, the first steps of TDA degradation and the intermediates that might be produced are **not reported** in the supplied context.",
+      "sources": [
+        {
+          "pmid": "7979960",
+          "journal": "Archives of toxicology",
+          "year": "1994"
+        },
+        {
+          "pmid": "8777457",
+          "journal": "Occupational and environmental medicine",
+          "year": "1996"
+        },
+        {
+          "pmid": "23507364",
+          "journal": "Journal of hazardous materials",
+          "year": "2013"
+        },
+        {
+          "pmid": "35752150",
+          "journal": "Journal of chromatography. A",
+          "year": "2022"
+        },
+        {
+          "pmid": "9260112",
+          "journal": "Journal of biomedical materials research",
+          "year": "1997"
+        },
+        {
+          "pmid": "23172986",
+          "journal": "Human and ecological risk assessment : HERA",
+          "year": "2012"
+        },
+        {
+          "pmid": "7618164",
+          "journal": "Toxicology letters",
+          "year": "1995"
+        },
+        {
+          "pmid": "39893984",
+          "journal": "Journal of hazardous materials",
+          "year": "2025"
+        },
+        {
+          "pmid": "23077796",
+          "journal": "La Medicina del lavoro",
+          "year": "2012"
+        },
+        {
+          "pmid": "15918038",
+          "journal": "International archives of occupational and environmental health",
+          "year": "2005"
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "question": "What is known about the cleavage of the aromatic ring of TDA and about the downstream pathway that feeds central metabolism?",
+      "answer": "**Cleavage of the aromatic ring of TDA**\n\n- The provided literature does not contain any experimental description of a biochemical reaction that cleaves the aromatic ring of 2,4‑diaminotoluene (TDA). No enzyme, gene, or intermediate that effects aromatic‑ring scission of TDA is reported in the cited sources.\n\n**Down‑stream pathway that feeds central metabolism**\n\n- One study reports that a bacterial strain is capable of using 2,4‑diaminotoluene (a common precursor and putative degradation intermediate of polyurethanes) as the sole source of carbon, nitrogen and energy. Whole‑genome sequencing of this strain revealed numerous catabolic genes for aromatic compounds, and the authors proposed a degradation pathway for 2,4‑diaminotoluene based on growth experiments and comparative analysis of oxygenase sequences in the genome【PMID: 32292389】.  \n- The specific enzymes, genes, or metabolic intermediates that connect the initial degradation of TDA to central metabolic routes (e.g., the tricarboxylic‑acid cycle, glycolysis, or the pentose‑phosphate pathway) are **not detailed** in the excerpt; only the existence of a proposed pathway and the presence of “numerous catabolic genes for aromatic compounds” are mentioned.\n\n**Summary**\n\n- No ring‑cleavage reaction for TDA is described in the supplied references.  \n- A bacterial strain capable of mineralising TDA has been identified, and a putative degradation pathway has been proposed (PMID 32292389), but the exact enzymatic steps and how the resulting metabolites enter central metabolism are not provided in the given context.",
+      "sources": [
+        {
+          "pmid": "8125084",
+          "journal": "Environmental and molecular mutagenesis",
+          "year": "1994"
+        },
+        {
+          "pmid": "8819302",
+          "journal": "Xenobiotica; the fate of foreign compounds in biological systems",
+          "year": "1996"
+        },
+        {
+          "pmid": "7979960",
+          "journal": "Archives of toxicology",
+          "year": "1994"
+        },
+        {
+          "pmid": "1965872",
+          "journal": "Toxicology and industrial health",
+          "year": "1990"
+        },
+        {
+          "pmid": "9260112",
+          "journal": "Journal of biomedical materials research",
+          "year": "1997"
+        },
+        {
+          "pmid": "8384886",
+          "journal": "Biological mass spectrometry",
+          "year": "1993"
+        },
+        {
+          "pmid": "7652749",
+          "journal": "Toxicology and industrial health",
+          "year": "1995"
+        },
+        {
+          "pmid": "2233826",
+          "journal": "Mutation research",
+          "year": "1990"
+        },
+        {
+          "pmid": "32292389",
+          "journal": "Frontiers in microbiology",
+          "year": "2020"
+        },
+        {
+          "pmid": "31247438",
+          "journal": "The Science of the total environment",
+          "year": "2019"
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "question": "Which steps of TDA degradation have no enzyme or gene identified in the literature?",
+      "answer": "**Steps of the 2,4‑toluene‑diamine (TDA) degradation pathway for which no specific enzyme or gene has been reported in the supplied literature**\n\n| Degradation step (as described in the provided sources) | Evidence that the step occurs | Evidence that **no** enzyme or gene has been identified |\n|---|---|---|\n| **Extracellular hydrolysis of a polyurethane (PU) oligomer by outer‑membrane vesicles (OMVs)** – activity measured as “esterase activity” in the OMV fraction of *Pseudomonas capeferrum* TDA1. | Purified OMVs from cells grown on a PU oligomer showed higher esterase activity than whole‑cell pellets, and mass‑spectrometry detected hydrolases in the OMV fraction. (PMID 35177693) | The study reports only **hydrolase activity** and mass‑spectrometry identification of proteins; it does **not** assign any of those proteins to a specific gene or name a defined enzyme responsible for the PU‑ester cleavage. (PMID 35177693) |\n| **Uptake and intracellular catabolism of the released 2,4‑TDA (or its immediate oxidation products)** after the extracellular hydrolytic step. | RNA‑seq data confirmed that the previously described degradation pathway for 2,4‑TDA is operative in *P. capeferrum* TDA1 when grown on a PU oligomer. (PMID 35177693) | The RNA‑seq analysis validates the pathway but does **not** pinpoint individual genes or enzymes for the downstream transformations (e.g., deamination, ring‑opening, further oxidation). No specific gene names or enzyme activities are reported for these intracellular steps. (PMID 35177693) |\n| **Fungal degradation of 2,4‑TDA by *Aspergillus nidulans*** isolated from a PU‑foam dumping site. | The review describes successful biodegradation of 2,4‑TDA by this fungus and mentions the existence of “biosensors for various biogenic and synthetic amines.” (PMID 11783783) | No enzymes, catalytic proteins, or genes are cited in the review for the fungal catabolic reactions; the discussion is limited to the occurrence of degradation and to biosensor development. (PMID 11783783) |\n\n### Summary\n- The **extracellular PU‑ester hydrolysis** mediated by OMV‑associated esterases is demonstrated (PMID 35177693), but the **specific enzyme(s) and corresponding gene(s) have not been identified** in that report.\n- The **subsequent intracellular breakdown of the liberated 2,4‑TDA** is inferred from pathway confirmation (PMID 35177693), yet **no individual genes or enzymes are assigned** to those metabolic steps.\n- **Fungal degradation** of 2,4‑TDA by *A. nidulans* is reported (PMID 11783783) without any identified catalytic genes or enzymes.\n\nThese are the only degradation steps mentioned in the supplied context that lack a reported enzyme or gene. No other steps are described in the provided references, so any additional gaps cannot be addressed with the given information.",
+      "sources": [
+        {
+          "pmid": "7979960",
+          "journal": "Archives of toxicology",
+          "year": "1994"
+        },
+        {
+          "pmid": "9260112",
+          "journal": "Journal of biomedical materials research",
+          "year": "1997"
+        },
+        {
+          "pmid": "35177693",
+          "journal": "Scientific reports",
+          "year": "2022"
+        },
+        {
+          "pmid": "8777457",
+          "journal": "Occupational and environmental medicine",
+          "year": "1996"
+        },
+        {
+          "pmid": "22634710",
+          "journal": "Mutation research",
+          "year": "2012"
+        },
+        {
+          "pmid": "9069099",
+          "journal": "The Analyst",
+          "year": "1997"
+        },
+        {
+          "pmid": "11783783",
+          "journal": "Analytical sciences : the international journal of the Japan Society for Analytical Chemistry",
+          "year": "2001"
+        },
+        {
+          "pmid": "7885366",
+          "journal": "Mutation research",
+          "year": "1995"
+        },
+        {
+          "pmid": "39893984",
+          "journal": "Journal of hazardous materials",
+          "year": "2025"
+        }
+      ]
+    },
+    {
+      "id": "Q6",
+      "question": "Has growth on TDA as the sole source of carbon or nitrogen been reported, and in which organisms?",
+      "answer": "The supplied literature does **not** contain a report of any microorganism or plant that has been shown to grow with 2,4‑diaminotoluene (TDA) as the **sole** source of carbon or nitrogen.\n\n* The only organism mentioned in connection with TDA is **Aspergillus nidulans**, which was isolated from a polyurethane‑foam dumping site and used in a study of **biodegradation** of 2,4‑TDA (PMID 11783783). The article describes the fungus’s ability to degrade TDA, but it does **not** state that the fungus can use TDA as its exclusive carbon or nitrogen source.\n\n* All other references (PMID 7979960, 8777457, 9069099, 15918038, 16924960, 23507364) discuss TDA/TDI exposure, metabolism, or environmental concentrations, but none report growth on TDA as the sole nutrient.\n\n**Conclusion:** Within the provided context, growth on TDA as the sole carbon or nitrogen source has not been reported for any organism.",
+      "sources": [
+        {
+          "pmid": "16924960",
+          "journal": "International journal of phytoremediation",
+          "year": "2006"
+        },
+        {
+          "pmid": "7979960",
+          "journal": "Archives of toxicology",
+          "year": "1994"
+        },
+        {
+          "pmid": "8777457",
+          "journal": "Occupational and environmental medicine",
+          "year": "1996"
+        },
+        {
+          "pmid": "23507364",
+          "journal": "Journal of hazardous materials",
+          "year": "2013"
+        },
+        {
+          "pmid": "11783783",
+          "journal": "Analytical sciences : the international journal of the Japan Society for Analytical Chemistry",
+          "year": "2001"
+        },
+        {
+          "pmid": "9069099",
+          "journal": "The Analyst",
+          "year": "1997"
+        },
+        {
+          "pmid": "15918038",
+          "journal": "International archives of occupational and environmental health",
+          "year": "2005"
+        }
+      ]
+    },
+    {
+      "id": "Q7",
+      "question": "What is known about the toxicity of TDA and of its degradation intermediates to bacteria?",
+      "answer": "The supplied literature does not contain any reported data on the toxicity of 2,4‑toluene‑diamine (TDA) or of its degradation intermediates toward bacterial cells.  \n\n- The study on *Pseudomonas capeferrum* TDA1 describes extracellular degradation of a polyurethane oligomer and confirms the known TDA degradation pathway (PMID 35177693), but it does not assess the toxic effects of TDA or its metabolites on the bacterium.  \n- The other references (PMIDs 7979960, 7652749, 15534959, 23507364, 9260112, 39893984, 35386221, 8777457) discuss TDA formation, environmental concentrations, toxicokinetics in mammals, analytical methods, or ecological effects on non‑bacterial organisms, but none evaluate bacterial toxicity.  \n\n**Conclusion:** Within the provided context, toxicity of TDA and its degradation intermediates to bacteria is not reported.",
+      "sources": [
+        {
+          "pmid": "7979960",
+          "journal": "Archives of toxicology",
+          "year": "1994"
+        },
+        {
+          "pmid": "35177693",
+          "journal": "Scientific reports",
+          "year": "2022"
+        },
+        {
+          "pmid": "23172986",
+          "journal": "Human and ecological risk assessment : HERA",
+          "year": "2012"
+        },
+        {
+          "pmid": "7652749",
+          "journal": "Toxicology and industrial health",
+          "year": "1995"
+        },
+        {
+          "pmid": "15534959",
+          "journal": "Scandinavian journal of work, environment & health",
+          "year": "2004"
+        },
+        {
+          "pmid": "39893984",
+          "journal": "Journal of hazardous materials",
+          "year": "2025"
+        },
+        {
+          "pmid": "23507364",
+          "journal": "Journal of hazardous materials",
+          "year": "2013"
+        },
+        {
+          "pmid": "9260112",
+          "journal": "Journal of biomedical materials research",
+          "year": "1997"
+        },
+        {
+          "pmid": "35386221",
+          "journal": "Computational toxicology (Amsterdam, Netherlands)",
+          "year": "2022"
+        },
+        {
+          "pmid": "8777457",
+          "journal": "Occupational and environmental medicine",
+          "year": "1996"
+        }
+      ]
+    }
+  ]
+}

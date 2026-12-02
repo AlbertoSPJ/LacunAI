@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-02",
+  "tda": {
+    "articles": 336,
+    "with_abstract": 329,
+    "with_mesh": 278,
+    "first_year": 1990,
+    "last_year": 2026
+  },
+  "arom_catabolism": {
+    "articles": 2382,
+    "with_abstract": 2379,
+    "with_mesh": 2060,
+    "first_year": 1990,
+    "last_year": 2027
+  }
+}

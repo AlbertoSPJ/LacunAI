@@ -1,0 +1,12 @@
+{
+  "_note": "Fixed BEFORE running the pilot. Do not edit after the first run; add new questions under a new file instead.",
+  "questions": [
+    {"id": "Q1", "text": "Which microorganisms have been reported to degrade or transform toluenediamine (TDA) isomers, and what evidence is given for each?"},
+    {"id": "Q2", "text": "Which enzymes or genes have been reported for the degradation of TDA?"},
+    {"id": "Q3", "text": "What is known about the first steps of TDA degradation, including the intermediates formed?"},
+    {"id": "Q4", "text": "What is known about the cleavage of the aromatic ring of TDA and about the downstream pathway that feeds central metabolism?"},
+    {"id": "Q5", "text": "Which steps of TDA degradation have no enzyme or gene identified in the literature?"},
+    {"id": "Q6", "text": "Has growth on TDA as the sole source of carbon or nitrogen been reported, and in which organisms?"},
+    {"id": "Q7", "text": "What is known about the toxicity of TDA and of its degradation intermediates to bacteria?"}
+  ]
+}

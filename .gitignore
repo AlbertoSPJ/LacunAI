@@ -26,3 +26,8 @@ images/
 # Personal development notebook -- working notes, not part of the
 # public-facing project; README.md has the actual run instructions
 LacunAI_setup_en.ipynb
+
+.vscode/
+lacunai_tda_pilot.zip
+pilot/OLD_pilot/
+__pycache__/

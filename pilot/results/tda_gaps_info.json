@@ -1,0 +1,16 @@
+{
+  "mesh": {
+    "subset_total": 336,
+    "subset_with_mesh": 278,
+    "reference_total": 2381,
+    "reference_with_mesh": 2060
+  },
+  "enzymes": {
+    "subset_total": 336,
+    "subset_with_abstract": 329,
+    "reference_total": 2381,
+    "reference_with_abstract": 2378
+  },
+  "min_ref_freq_mesh": 0.02,
+  "min_ref_freq_enzyme": 0.01
+}

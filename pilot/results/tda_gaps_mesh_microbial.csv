@@ -1,0 +1,75 @@
+term,reference_n,reference_freq,subset_n,subset_freq,gap_ratio
+Polycyclic Aromatic Hydrocarbons,605,0.2937,0,0.0,0.0
+Soil Microbiology,429,0.2083,0,0.0,0.0
+Soil,251,0.1218,0,0.0,0.0
+Phylogeny,199,0.0966,0,0.0,0.0
+Petroleum,190,0.0922,0,0.0,0.0
+Phenanthrenes,185,0.0898,0,0.0,0.0
+Microbiota,159,0.0772,0,0.0,0.0
+Hydrocarbons,148,0.0718,0,0.0,0.0
+Molecular Sequence Data,122,0.0592,0,0.0,0.0
+Pseudomonas putida,119,0.0578,0,0.0,0.0
+Pyrenes,113,0.0549,0,0.0,0.0
+"Hydrocarbons, Aromatic",111,0.0539,0,0.0,0.0
+Metabolic Networks and Pathways,102,0.0495,0,0.0,0.0
+Wastewater,97,0.0471,0,0.0,0.0
+Ecosystem,94,0.0456,0,0.0,0.0
+Microbial Consortia,93,0.0451,0,0.0,0.0
+Dioxygenases,89,0.0432,0,0.0,0.0
+Naphthalenes,86,0.0417,0,0.0,0.0
+Seawater,78,0.0379,0,0.0,0.0
+Lignin,74,0.0359,0,0.0,0.0
+"Sequence Analysis, DNA",72,0.035,0,0.0,0.0
+"Genome, Bacterial",71,0.0345,0,0.0,0.0
+Fungi,68,0.033,0,0.0,0.0
+Biofilms,67,0.0325,0,0.0,0.0
+Petroleum Pollution,65,0.0316,0,0.0,0.0
+Gastrointestinal Microbiome,65,0.0316,0,0.0,0.0
+Carbon,64,0.0311,0,0.0,0.0
+Rhodococcus,64,0.0311,0,0.0,0.0
+Aerobiosis,63,0.0306,0,0.0,0.0
+Plasmids,61,0.0296,0,0.0,0.0
+Base Sequence,61,0.0296,0,0.0,0.0
+Amino Acid Sequence,53,0.0257,0,0.0,0.0
+Metagenomics,53,0.0257,0,0.0,0.0
+Phenols,51,0.0248,0,0.0,0.0
+Multigene Family,51,0.0248,0,0.0,0.0
+Nitrogen,51,0.0248,0,0.0,0.0
+Sphingomonadaceae,49,0.0238,0,0.0,0.0
+Oxygenases,48,0.0233,0,0.0,0.0
+Coloring Agents,48,0.0233,0,0.0,0.0
+Water Purification,47,0.0228,0,0.0,0.0
+Benzoates,45,0.0218,0,0.0,0.0
+Benzo(a)pyrene,44,0.0214,0,0.0,0.0
+"RNA, Ribosomal, 16S",278,0.135,1,0.027,0.2003
+Bacteria,699,0.3393,3,0.0811,0.239
+"Water Pollutants, Chemical",229,0.1112,2,0.0541,0.4863
+Soil Pollutants,450,0.2184,4,0.1081,0.4949
+Bacterial Proteins,223,0.1083,2,0.0541,0.4993
+Bioreactors,108,0.0524,1,0.027,0.5155
+"DNA, Bacterial",100,0.0485,1,0.027,0.5568
+"Gene Expression Regulation, Bacterial",99,0.0481,1,0.027,0.5624
+Xenobiotics,87,0.0422,1,0.027,0.64
+Surface-Active Agents,74,0.0359,1,0.027,0.7524
+Geologic Sediments,142,0.0689,2,0.0541,0.7842
+Environmental Monitoring,67,0.0325,1,0.027,0.831
+"Biodegradation, Environmental",1406,0.6825,21,0.5676,0.8316
+China,64,0.0311,1,0.027,0.8699
+Escherichia coli,63,0.0306,1,0.027,0.8837
+Pseudomonas,185,0.0898,3,0.0811,0.9028
+Toluene,57,0.0277,1,0.027,0.9768
+Water Microbiology,55,0.0267,1,0.027,1.0123
+Water,55,0.0267,1,0.027,1.0123
+Culture Media,51,0.0248,1,0.027,1.0917
+Plastics,47,0.0228,1,0.027,1.1846
+"Genes, Bacterial",90,0.0437,2,0.0541,1.2372
+Sewage,84,0.0408,2,0.0541,1.3256
+Phenol,42,0.0204,1,0.027,1.3256
+Bacillus,42,0.0204,1,0.027,1.3256
+Oxidation-Reduction,78,0.0379,2,0.0541,1.4276
+Environmental Pollutants,152,0.0738,4,0.1081,1.4651
+Anaerobiosis,107,0.0519,3,0.0811,1.561
+Gas Chromatography-Mass Spectrometry,63,0.0306,2,0.0541,1.7675
+"Waste Disposal, Fluid",71,0.0345,3,0.0811,2.3525
+Substrate Specificity,42,0.0204,3,0.0811,3.9768
+Biotransformation,71,0.0345,8,0.2162,6.2733

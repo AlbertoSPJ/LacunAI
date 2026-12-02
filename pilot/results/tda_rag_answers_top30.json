@@ -1,0 +1,958 @@
+{
+  "date": "2026-12-02",
+  "model": "openai/gpt-oss-120b",
+  "reasoning_effort": "low",
+  "embed_config": "minilm_tuned",
+  "top_k": 30,
+  "answers": [
+    {
+      "id": "Q1",
+      "question": "Which microorganisms have been reported to degrade or transform toluenediamine (TDA) isomers, and what evidence is given for each?",
+      "answer": "**Microorganisms reported to degrade or transform toluenediamine (TDA) isomers**\n\n| Microorganism (taxonomic level) | TDA isomer(s) involved | Evidence reported in the literature |\n|--------------------------------|------------------------|--------------------------------------|\n| *Not specified* (bacterial strains isolated from environmental samples) | 2,4‑TDA (2,4‑diaminotoluene) | The study describes a screening and enrichment strategy to isolate bacteria that can grow on the primary diamine 2,4‑diaminotoluene (TDA) as a carbon and nitrogen source, and provides protocols for monitoring TDA concentrations in bacterial enrichment cultures【33579414】. No specific species, strains, enzymes, or genes are named. |\n\n**What is not reported in the provided context**\n\n- No individual bacterial, fungal, or archaeal species are identified as capable of degrading or transforming any TDA isomer.  \n- No quantitative degradation data, metabolic pathways, enzymes, or genetic information are given for any microorganism.  \n\nThus, the only information available is that bacteria capable of utilizing 2,4‑TDA can be isolated using the described enrichment methods (PMID 33579414); specific microorganisms and supporting evidence are not provided in the supplied literature.",
+      "sources": [
+        {
+          "pmid": "35386221",
+          "journal": "Computational toxicology (Amsterdam, Netherlands)",
+          "year": "2022"
+        },
+        {
+          "pmid": "12400919",
+          "journal": "Journal of environmental monitoring : JEM",
+          "year": "2002"
+        },
+        {
+          "pmid": "8173666",
+          "journal": "Journal of chromatography. A",
+          "year": "1994"
+        },
+        {
+          "pmid": "11783783",
+          "journal": "Analytical sciences : the international journal of the Japan Society for Analytical Chemistry",
+          "year": "2001"
+        },
+        {
+          "pmid": "1848348",
+          "journal": "MMWR. Morbidity and mortality weekly report",
+          "year": "1991"
+        },
+        {
+          "pmid": "17728315",
+          "journal": "Occupational medicine (Oxford, England)",
+          "year": "2007"
+        },
+        {
+          "pmid": "16707328",
+          "journal": "Drug and chemical toxicology",
+          "year": "2006"
+        },
+        {
+          "pmid": "9134763",
+          "journal": "Journal of industrial microbiology & biotechnology",
+          "year": "1997"
+        },
+        {
+          "pmid": "9260112",
+          "journal": "Journal of biomedical materials research",
+          "year": "1997"
+        },
+        {
+          "pmid": "15918038",
+          "journal": "International archives of occupational and environmental health",
+          "year": "2005"
+        },
+        {
+          "pmid": "12191886",
+          "journal": "Toxicology letters",
+          "year": "2002"
+        },
+        {
+          "pmid": "14996045",
+          "journal": "Contact dermatitis",
+          "year": "2003"
+        },
+        {
+          "pmid": "35177693",
+          "journal": "Scientific reports",
+          "year": "2022"
+        },
+        {
+          "pmid": "16924960",
+          "journal": "International journal of phytoremediation",
+          "year": "2006"
+        },
+        {
+          "pmid": "8779450",
+          "journal": "The Analyst",
+          "year": "1996"
+        },
+        {
+          "pmid": "23077796",
+          "journal": "La Medicina del lavoro",
+          "year": "2012"
+        },
+        {
+          "pmid": "8280642",
+          "journal": "British journal of industrial medicine",
+          "year": "1993"
+        },
+        {
+          "pmid": "1660449",
+          "journal": "International archives of occupational and environmental health",
+          "year": "1991"
+        },
+        {
+          "pmid": "41736322",
+          "journal": "International journal of environmental health research",
+          "year": "2026"
+        },
+        {
+          "pmid": "26294200",
+          "journal": "International journal of occupational medicine and environmental health",
+          "year": "2015"
+        },
+        {
+          "pmid": "28337504",
+          "journal": "Archives of toxicology",
+          "year": "2017"
+        },
+        {
+          "pmid": "31872276",
+          "journal": "Analytical and bioanalytical chemistry",
+          "year": "2020"
+        },
+        {
+          "pmid": "29888024",
+          "journal": "Journal of analytical methods in chemistry",
+          "year": "2018"
+        },
+        {
+          "pmid": "1965872",
+          "journal": "Toxicology and industrial health",
+          "year": "1990"
+        },
+        {
+          "pmid": "31247438",
+          "journal": "The Science of the total environment",
+          "year": "2019"
+        },
+        {
+          "pmid": "33579414",
+          "journal": "Methods in enzymology",
+          "year": "2021"
+        },
+        {
+          "pmid": "9069099",
+          "journal": "The Analyst",
+          "year": "1997"
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "question": "Which enzymes or genes have been reported for the degradation of TDA?",
+      "answer": "**Enzymes reported to act on TDA (or TDA‑containing polymer fragments)**  \n\n- **Cholesterol esterase (CE)** – used in a biodegradation assay of a polyester‑urethane synthesized with TDI; CE released hard‑segment degradation products that still contained TDA‑derived moieties【pmid: 7829548】.  \n- **Horseradish peroxidase (HRP)** – employed in the same assay as a complementary enzyme; its activity contributed to the release of degradation products, although the primary effect on TDA release was attributed to CE【pmid: 7829548】.  \n- **Extracellular esterase(s) associated with outer‑membrane vesicles (OMVs)** – purified OMVs from *Pseudomonas capeferrum* TDA1 grown on a PU oligomer displayed higher esterase activity than whole‑cell pellets, implicating OMV‑borne esterases in the extracellular breakdown of PU‑derived TDA intermediates【pmid: 35177693】.  \n\n**Genes reported in the context of TDA degradation**  \n\n- **Catabolic genes for aromatic‑compound degradation** – whole‑genome sequencing of *Pseudomonas capeferrum* TDA1 revealed numerous genes encoding enzymes involved in aromatic‑compound catabolism; these genes were used to propose a degradation pathway for 2,4‑diaminotoluene (the TDA isomer)【pmid: 32292389】. (No individual gene identifiers are provided in the supplied text.)  \n\n**Microbial strains reported to degrade TDA (no specific enzyme or gene named)**  \n\n- **Aspergillus nidulans** – isolated from a polyurethane‑foam dumping site and reported to biodegrade 2,4‑TDA, but the study does not name the responsible enzymes or genes【pmid: 11783783】.  \n- **Activated‑sludge community acclimated with aniline and TDA** – a micro‑organic‑enzyme system capable of metabolising TDA was obtained after ~200 days of acclimation; the study reports increased respiration and first‑order TDA disappearance but does not identify the specific enzymes or genes involved【pmid: 20032816】.  \n\n**What is not reported in the provided context**  \n\n- No specific gene names (e.g., *tod*, *nah*, *cat* operons) or individual enzyme sequences have been identified for direct TDA catabolism.  \n- No detailed biochemical characterisation (kinetics, substrate specificity) of the esterases or other enzymes beyond the activity assays mentioned above.",
+      "sources": [
+        {
+          "pmid": "7979960",
+          "journal": "Archives of toxicology",
+          "year": "1994"
+        },
+        {
+          "pmid": "9069099",
+          "journal": "The Analyst",
+          "year": "1997"
+        },
+        {
+          "pmid": "9260112",
+          "journal": "Journal of biomedical materials research",
+          "year": "1997"
+        },
+        {
+          "pmid": "7618164",
+          "journal": "Toxicology letters",
+          "year": "1995"
+        },
+        {
+          "pmid": "11783783",
+          "journal": "Analytical sciences : the international journal of the Japan Society for Analytical Chemistry",
+          "year": "2001"
+        },
+        {
+          "pmid": "35177693",
+          "journal": "Scientific reports",
+          "year": "2022"
+        },
+        {
+          "pmid": "22634710",
+          "journal": "Mutation research",
+          "year": "2012"
+        },
+        {
+          "pmid": "8777457",
+          "journal": "Occupational and environmental medicine",
+          "year": "1996"
+        },
+        {
+          "pmid": "1848348",
+          "journal": "MMWR. Morbidity and mortality weekly report",
+          "year": "1991"
+        },
+        {
+          "pmid": "1660449",
+          "journal": "International archives of occupational and environmental health",
+          "year": "1991"
+        },
+        {
+          "pmid": "15918038",
+          "journal": "International archives of occupational and environmental health",
+          "year": "2005"
+        },
+        {
+          "pmid": "39893984",
+          "journal": "Journal of hazardous materials",
+          "year": "2025"
+        },
+        {
+          "pmid": "32292389",
+          "journal": "Frontiers in microbiology",
+          "year": "2020"
+        },
+        {
+          "pmid": "23172986",
+          "journal": "Human and ecological risk assessment : HERA",
+          "year": "2012"
+        },
+        {
+          "pmid": "16707328",
+          "journal": "Drug and chemical toxicology",
+          "year": "2006"
+        },
+        {
+          "pmid": "8384886",
+          "journal": "Biological mass spectrometry",
+          "year": "1993"
+        },
+        {
+          "pmid": "8125084",
+          "journal": "Environmental and molecular mutagenesis",
+          "year": "1994"
+        },
+        {
+          "pmid": "7663680",
+          "journal": "Journal of chromatography. B, Biomedical applications",
+          "year": "1995"
+        },
+        {
+          "pmid": "12400919",
+          "journal": "Journal of environmental monitoring : JEM",
+          "year": "2002"
+        },
+        {
+          "pmid": "7829548",
+          "journal": "Journal of biomedical materials research",
+          "year": "1994"
+        },
+        {
+          "pmid": "35752150",
+          "journal": "Journal of chromatography. A",
+          "year": "2022"
+        },
+        {
+          "pmid": "24275315",
+          "journal": "Mutagenesis",
+          "year": "2014"
+        },
+        {
+          "pmid": "7885366",
+          "journal": "Mutation research",
+          "year": "1995"
+        },
+        {
+          "pmid": "10813366",
+          "journal": "Cell biology and toxicology",
+          "year": "1999"
+        },
+        {
+          "pmid": "41736322",
+          "journal": "International journal of environmental health research",
+          "year": "2026"
+        },
+        {
+          "pmid": "7620849",
+          "journal": "Chemosphere",
+          "year": "1995"
+        },
+        {
+          "pmid": "20032816",
+          "journal": "Pharmacogenetics and genomics",
+          "year": "2010"
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "question": "What is known about the first steps of TDA degradation, including the intermediates formed?",
+      "answer": "The supplied references do not describe a microbial catabolic pathway for toluene‑2,4‑diamine (TDA, also called 2,4‑diaminotoluene). All of the cited work concerns toxicokinetic or analytical aspects of TDA in mammals or in occupational exposure settings, and none reports enzymes, genes, or metabolic intermediates that would represent the initial steps of a biodegradation pathway.\n\n**What the provided literature reports about TDA**\n\n| Reference (PMID) | Main focus related to TDA |\n|------------------|---------------------------|\n| **16337724** (2006) | Shows that TDI and TDA can act on ligand‑gated ion‑channel receptors, suggesting possible neurotoxicity, but gives no information on microbial metabolism. |\n| **9075314** (1997) | Describes occupational monitoring of TDA (and its deuterated internal standard) in plasma and urine of exposed workers; reports concentration ranges and pharmacokinetic parameters (e.g., half‑time ≈ 10 days), but no microbial degradation data. |\n| **22178964** (2012) | Includes 2,4‑diaminotoluene as one of six test chemicals in a standardized in‑vitro assay (SHE CTA) for skin sensitisation; the study is methodological and does not address microbial catabolism. |\n| (1995) study (no PMID) | Reports quantitative extraction of TDA adducts after hemoglobin hydrolysis for accurate yield determination; again, no microbial degradation information. |\n\n**What is *not* reported**\n\n- No identification of microbial enzymes, genes, or transporters that initiate TDA breakdown.  \n- No description of primary chemical transformations by microbes (e.g., hydroxylation, deamination, ring‑cleavage).  \n- No intermediate metabolites that would constitute the “first steps” of a biodegradation pathway.\n\n**Conclusion**\n\nWithin the provided context, there is no information on the initial microbial degradation of TDA or the intermediates formed during such a process. The literature cited focuses exclusively on toxicological, analytical, and methodological aspects of TDA in mammalian or occupational contexts.",
+      "sources": [
+        {
+          "pmid": "7979960",
+          "journal": "Archives of toxicology",
+          "year": "1994"
+        },
+        {
+          "pmid": "8777457",
+          "journal": "Occupational and environmental medicine",
+          "year": "1996"
+        },
+        {
+          "pmid": "23507364",
+          "journal": "Journal of hazardous materials",
+          "year": "2013"
+        },
+        {
+          "pmid": "35752150",
+          "journal": "Journal of chromatography. A",
+          "year": "2022"
+        },
+        {
+          "pmid": "9260112",
+          "journal": "Journal of biomedical materials research",
+          "year": "1997"
+        },
+        {
+          "pmid": "23172986",
+          "journal": "Human and ecological risk assessment : HERA",
+          "year": "2012"
+        },
+        {
+          "pmid": "7618164",
+          "journal": "Toxicology letters",
+          "year": "1995"
+        },
+        {
+          "pmid": "39893984",
+          "journal": "Journal of hazardous materials",
+          "year": "2025"
+        },
+        {
+          "pmid": "23077796",
+          "journal": "La Medicina del lavoro",
+          "year": "2012"
+        },
+        {
+          "pmid": "15918038",
+          "journal": "International archives of occupational and environmental health",
+          "year": "2005"
+        },
+        {
+          "pmid": "9069099",
+          "journal": "The Analyst",
+          "year": "1997"
+        },
+        {
+          "pmid": "37145999",
+          "journal": "Toxicology and industrial health",
+          "year": "2023"
+        },
+        {
+          "pmid": "17582582",
+          "journal": "Journal of applied toxicology : JAT",
+          "year": "2008"
+        },
+        {
+          "pmid": "22178964",
+          "journal": "Mutation research",
+          "year": "2012"
+        },
+        {
+          "pmid": "1660449",
+          "journal": "International archives of occupational and environmental health",
+          "year": "1991"
+        },
+        {
+          "pmid": "8384886",
+          "journal": "Biological mass spectrometry",
+          "year": "1993"
+        },
+        {
+          "pmid": "12400919",
+          "journal": "Journal of environmental monitoring : JEM",
+          "year": "2002"
+        },
+        {
+          "pmid": "9075314",
+          "journal": "American Industrial Hygiene Association journal",
+          "year": "1997"
+        },
+        {
+          "pmid": "8280642",
+          "journal": "British journal of industrial medicine",
+          "year": "1993"
+        },
+        {
+          "pmid": "7829548",
+          "journal": "Journal of biomedical materials research",
+          "year": "1994"
+        },
+        {
+          "pmid": "7663680",
+          "journal": "Journal of chromatography. B, Biomedical applications",
+          "year": "1995"
+        },
+        {
+          "pmid": "16337724",
+          "journal": "Toxicology",
+          "year": "2006"
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "question": "What is known about the cleavage of the aromatic ring of TDA and about the downstream pathway that feeds central metabolism?",
+      "answer": "The supplied references do not contain any information on microbial aromatic‑ring cleavage of 2,4‑diaminotoluene (TDA) or on the subsequent metabolic pathway that would channel degradation products into central metabolism (e.g., the tricarboxylic‑acid cycle, glycolysis, or the glyoxylate shunt).  \n\nAll of the cited studies focus on toxicological, pharmacokinetic, or analytical aspects of TDA (e.g., its carcinogenicity, neurotoxicity, DNA‑adduct formation, urinary levels in exposed workers, or interactions with metabolic enzymes such as CYP1A). None describe:\n\n* The enzymes (dioxygenases, monooxygenases, etc.) that initiate aromatic‑ring opening of TDA.  \n* The chemical structures of any ring‑cleavage intermediates.  \n* The downstream metabolites that would enter central metabolic pathways.  \n* The genes, operons, or regulatory circuits that encode a TDA‑catabolic pathway.\n\nTherefore, based on the provided context, nothing is reported about the enzymatic ring‑cleavage of TDA or the downstream catabolic route that feeds central metabolism.",
+      "sources": [
+        {
+          "pmid": "8125084",
+          "journal": "Environmental and molecular mutagenesis",
+          "year": "1994"
+        },
+        {
+          "pmid": "8819302",
+          "journal": "Xenobiotica; the fate of foreign compounds in biological systems",
+          "year": "1996"
+        },
+        {
+          "pmid": "7979960",
+          "journal": "Archives of toxicology",
+          "year": "1994"
+        },
+        {
+          "pmid": "1965872",
+          "journal": "Toxicology and industrial health",
+          "year": "1990"
+        },
+        {
+          "pmid": "9260112",
+          "journal": "Journal of biomedical materials research",
+          "year": "1997"
+        },
+        {
+          "pmid": "8384886",
+          "journal": "Biological mass spectrometry",
+          "year": "1993"
+        },
+        {
+          "pmid": "7652749",
+          "journal": "Toxicology and industrial health",
+          "year": "1995"
+        },
+        {
+          "pmid": "2233826",
+          "journal": "Mutation research",
+          "year": "1990"
+        },
+        {
+          "pmid": "32292389",
+          "journal": "Frontiers in microbiology",
+          "year": "2020"
+        },
+        {
+          "pmid": "31247438",
+          "journal": "The Science of the total environment",
+          "year": "2019"
+        },
+        {
+          "pmid": "16041575",
+          "journal": "Applied microbiology and biotechnology",
+          "year": "2006"
+        },
+        {
+          "pmid": "2070495",
+          "journal": "Carcinogenesis",
+          "year": "1991"
+        },
+        {
+          "pmid": "29888024",
+          "journal": "Journal of analytical methods in chemistry",
+          "year": "2018"
+        },
+        {
+          "pmid": "12400919",
+          "journal": "Journal of environmental monitoring : JEM",
+          "year": "2002"
+        },
+        {
+          "pmid": "8498094",
+          "journal": "Xenobiotica; the fate of foreign compounds in biological systems",
+          "year": "1993"
+        },
+        {
+          "pmid": "7663680",
+          "journal": "Journal of chromatography. B, Biomedical applications",
+          "year": "1995"
+        },
+        {
+          "pmid": "39893984",
+          "journal": "Journal of hazardous materials",
+          "year": "2025"
+        },
+        {
+          "pmid": "41736322",
+          "journal": "International journal of environmental health research",
+          "year": "2026"
+        },
+        {
+          "pmid": "9520355",
+          "journal": "Toxicological sciences : an official journal of the Society of Toxicology",
+          "year": "1998"
+        },
+        {
+          "pmid": "23172986",
+          "journal": "Human and ecological risk assessment : HERA",
+          "year": "2012"
+        },
+        {
+          "pmid": "7885366",
+          "journal": "Mutation research",
+          "year": "1995"
+        },
+        {
+          "pmid": "8777457",
+          "journal": "Occupational and environmental medicine",
+          "year": "1996"
+        },
+        {
+          "pmid": "8685904",
+          "journal": "Toxicology and applied pharmacology",
+          "year": "1996"
+        },
+        {
+          "pmid": "16337724",
+          "journal": "Toxicology",
+          "year": "2006"
+        },
+        {
+          "pmid": "7761993",
+          "journal": "Toxicology",
+          "year": "1995"
+        },
+        {
+          "pmid": "12191886",
+          "journal": "Toxicology letters",
+          "year": "2002"
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "question": "Which steps of TDA degradation have no enzyme or gene identified in the literature?",
+      "answer": "**Steps of the 2,4‑/2,6‑toluene‑diamine (TDA) degradation pathway for which no enzyme or gene has been reported in the supplied literature**\n\n| Degradation step (as inferred from the proposed pathways) | Evidence that the step is *not* linked to a specific enzyme or gene in the provided references |\n|-----------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|\n| **1. Initial oxidative conversion of TDA to a ring‑activated intermediate (e.g., catechol‑type or quinone‑type product).** | The 2022 *Scientific Reports* article describes a model for extracellular PU degradation that involves “hydrolases in the OMV fraction possibly involved in extracellular PU degradation” (pmid 35177693), but it does **not** identify any enzyme or gene responsible for the first oxidation of TDA itself. |\n| **2. Aromatic ring‑cleavage of the oxidized TDA intermediate (e.g., catechol‑1,2‑dioxygenase or catechol‑2,3‑dioxygenase activity).** | The same 2022 study (pmid 35177693) proposes a degradation pathway but provides only “mass‑spectrometry‑identified hydrolases” and no specific dioxygenase or other ring‑cleaving enzyme, nor any corresponding gene. |\n| **3. Down‑stream processing of the ring‑cleavage products to central metabolites (e.g., conversion to acetyl‑CoA, succinate, etc.).** | The 2020 *Frontiers in Microbiology* genome analysis reports the presence of “numerous catabolic genes for aromatic compounds” (pmid 32292389) and proposes a pathway, yet it does **not** assign particular genes or enzymes to the steps that further mineralize the ring‑cleavage fragments. |\n| **4. Release of free TDA from polymer‑bound TDI adducts (hydrolytic de‑conjugation).** | The 1994 *Journal of Biomedical Materials Research* work shows that “the bulk of the incorporated radiolabeled TDI was still covalently bonded … and was not released as pure TDA” (pmid 7829548). No enzyme or gene responsible for cleaving the urethane/urea linkages to liberate free TDA is described. |\n\n**Summary**\n\n- The literature supplied identifies extracellular esterases/hydrolases in outer‑membrane vesicles (pmid 35177693) and a set of aromatic‑catabolic genes in the genome of *Pseudomonas capeferrum* TDA1 (pmid 32292389).  \n- However, **no specific enzyme or gene has been reported for the initial oxidation of TDA, the aromatic ring‑cleavage step, the subsequent mineralization of the cleavage products, or the hydrolytic release of free TDA from polymer‑bound adducts**.  \n\nThus, those four steps remain enzymatically and genetically uncharacterized in the provided references.",
+      "sources": [
+        {
+          "pmid": "7979960",
+          "journal": "Archives of toxicology",
+          "year": "1994"
+        },
+        {
+          "pmid": "9260112",
+          "journal": "Journal of biomedical materials research",
+          "year": "1997"
+        },
+        {
+          "pmid": "35177693",
+          "journal": "Scientific reports",
+          "year": "2022"
+        },
+        {
+          "pmid": "8777457",
+          "journal": "Occupational and environmental medicine",
+          "year": "1996"
+        },
+        {
+          "pmid": "22634710",
+          "journal": "Mutation research",
+          "year": "2012"
+        },
+        {
+          "pmid": "9069099",
+          "journal": "The Analyst",
+          "year": "1997"
+        },
+        {
+          "pmid": "11783783",
+          "journal": "Analytical sciences : the international journal of the Japan Society for Analytical Chemistry",
+          "year": "2001"
+        },
+        {
+          "pmid": "7885366",
+          "journal": "Mutation research",
+          "year": "1995"
+        },
+        {
+          "pmid": "39893984",
+          "journal": "Journal of hazardous materials",
+          "year": "2025"
+        },
+        {
+          "pmid": "7618164",
+          "journal": "Toxicology letters",
+          "year": "1995"
+        },
+        {
+          "pmid": "15918038",
+          "journal": "International archives of occupational and environmental health",
+          "year": "2005"
+        },
+        {
+          "pmid": "7829548",
+          "journal": "Journal of biomedical materials research",
+          "year": "1994"
+        },
+        {
+          "pmid": "32292389",
+          "journal": "Frontiers in microbiology",
+          "year": "2020"
+        },
+        {
+          "pmid": "23172986",
+          "journal": "Human and ecological risk assessment : HERA",
+          "year": "2012"
+        },
+        {
+          "pmid": "36879522",
+          "journal": "Human & experimental toxicology",
+          "year": "2023"
+        },
+        {
+          "pmid": "7620849",
+          "journal": "Chemosphere",
+          "year": "1995"
+        },
+        {
+          "pmid": "1660449",
+          "journal": "International archives of occupational and environmental health",
+          "year": "1991"
+        },
+        {
+          "pmid": "35752150",
+          "journal": "Journal of chromatography. A",
+          "year": "2022"
+        },
+        {
+          "pmid": "24275315",
+          "journal": "Mutagenesis",
+          "year": "2014"
+        },
+        {
+          "pmid": "23077796",
+          "journal": "La Medicina del lavoro",
+          "year": "2012"
+        },
+        {
+          "pmid": "8384886",
+          "journal": "Biological mass spectrometry",
+          "year": "1993"
+        },
+        {
+          "pmid": "8280642",
+          "journal": "British journal of industrial medicine",
+          "year": "1993"
+        },
+        {
+          "pmid": "32277289",
+          "journal": "Environmental monitoring and assessment",
+          "year": "2020"
+        },
+        {
+          "pmid": "12400919",
+          "journal": "Journal of environmental monitoring : JEM",
+          "year": "2002"
+        },
+        {
+          "pmid": "16707328",
+          "journal": "Drug and chemical toxicology",
+          "year": "2006"
+        },
+        {
+          "pmid": "8125084",
+          "journal": "Environmental and molecular mutagenesis",
+          "year": "1994"
+        }
+      ]
+    },
+    {
+      "id": "Q6",
+      "question": "Has growth on TDA as the sole source of carbon or nitrogen been reported, and in which organisms?",
+      "answer": "The literature supplied does **not** contain a report of any microorganism or plant that can grow with **toluenediamine (TDA)** as the **sole source of carbon or nitrogen**.\n\n* **Pseudomonas capeferrum TDA1** – The 2022 study (PMID 35177693) shows that this strain can *degrade* 2,4‑diaminotoluene (the TDA isomer) extracellularly, but the paper does not state that the bacterium can use TDA as its exclusive carbon or nitrogen source.\n\n* All other citations (PMID 1660449, PMID 8280642, PMID 14998020, PMID 16535348, PMID 21395949, PMID 7525201, PMID 16535348, PMID 1660449, etc.) describe either the **formation**, **measurement**, or **transformation** of TDA‑derived compounds (e.g., from TNT or DNT reduction) or the **toxicokinetics** of TDA in mammals, but none report growth on TDA as the sole nutrient.\n\n**Conclusion:** Within the provided context, no organism has been reported to grow on TDA as the sole carbon or nitrogen source. The only organism mentioned with respect to TDA is *Pseudomonas capeferrum TDA1*, which can degrade the compound (PMID 35177693) but not grow on it exclusively.",
+      "sources": [
+        {
+          "pmid": "16924960",
+          "journal": "International journal of phytoremediation",
+          "year": "2006"
+        },
+        {
+          "pmid": "7979960",
+          "journal": "Archives of toxicology",
+          "year": "1994"
+        },
+        {
+          "pmid": "8777457",
+          "journal": "Occupational and environmental medicine",
+          "year": "1996"
+        },
+        {
+          "pmid": "23507364",
+          "journal": "Journal of hazardous materials",
+          "year": "2013"
+        },
+        {
+          "pmid": "11783783",
+          "journal": "Analytical sciences : the international journal of the Japan Society for Analytical Chemistry",
+          "year": "2001"
+        },
+        {
+          "pmid": "9069099",
+          "journal": "The Analyst",
+          "year": "1997"
+        },
+        {
+          "pmid": "15918038",
+          "journal": "International archives of occupational and environmental health",
+          "year": "2005"
+        },
+        {
+          "pmid": "16157167",
+          "journal": "Chemosphere",
+          "year": "2005"
+        },
+        {
+          "pmid": "25603529",
+          "journal": "Bioresource technology",
+          "year": "2015"
+        },
+        {
+          "pmid": "8125084",
+          "journal": "Environmental and molecular mutagenesis",
+          "year": "1994"
+        },
+        {
+          "pmid": "15534959",
+          "journal": "Scandinavian journal of work, environment & health",
+          "year": "2004"
+        },
+        {
+          "pmid": "25463853",
+          "journal": "Ecotoxicology and environmental safety",
+          "year": "2015"
+        },
+        {
+          "pmid": "1653771",
+          "journal": "International archives of occupational and environmental health",
+          "year": "1991"
+        },
+        {
+          "pmid": "7663680",
+          "journal": "Journal of chromatography. B, Biomedical applications",
+          "year": "1995"
+        },
+        {
+          "pmid": "10813366",
+          "journal": "Cell biology and toxicology",
+          "year": "1999"
+        },
+        {
+          "pmid": "35752150",
+          "journal": "Journal of chromatography. A",
+          "year": "2022"
+        },
+        {
+          "pmid": "9134763",
+          "journal": "Journal of industrial microbiology & biotechnology",
+          "year": "1997"
+        },
+        {
+          "pmid": "1660449",
+          "journal": "International archives of occupational and environmental health",
+          "year": "1991"
+        },
+        {
+          "pmid": "21395949",
+          "journal": "Journal of applied microbiology",
+          "year": "2011"
+        },
+        {
+          "pmid": "7525201",
+          "journal": "Ecotoxicology and environmental safety",
+          "year": "1994"
+        },
+        {
+          "pmid": "16535348",
+          "journal": "Applied and environmental microbiology",
+          "year": "1996"
+        },
+        {
+          "pmid": "8280642",
+          "journal": "British journal of industrial medicine",
+          "year": "1993"
+        },
+        {
+          "pmid": "14998020",
+          "journal": "Environmental science & technology",
+          "year": "2004"
+        },
+        {
+          "pmid": "35177693",
+          "journal": "Scientific reports",
+          "year": "2022"
+        }
+      ]
+    },
+    {
+      "id": "Q7",
+      "question": "What is known about the toxicity of TDA and of its degradation intermediates to bacteria?",
+      "answer": "**What the supplied literature says about the toxicity of TDA (2,4‑ or 2,6‑toluene‑diamine) and of its degradation intermediates toward bacteria**\n\n| Finding | Source (PMID) |\n|---------|---------------|\n| The papers that discuss TDA (PMID 8280642, PMID 11478630) focus on biomonitoring of human exposure (plasma or urine concentrations) and do not evaluate any bactericidal, bacteriostatic, or growth‑inhibitory effects of TDA on bacterial cultures. | 8280642; 11478630 |\n| The study on genotoxicity of PDA derivatives (PMID 16707328) reports that several *o*-phenylenediamine (PDA) analogues gave positive results in an *umu* post‑treatment assay using *Salmonella typhimurium* TA1535/pSK1002, but this work does **not** involve TDA (2,4‑ or 2,6‑TDA) or its degradation products. | 16707328 |\n| The article on nitro‑aromatic degradation compounds (PMID 14551991) describes mutagenicity of 2,4‑ and 2,6‑dinitrotoluene and related hydroxylamine/amine derivatives in *Salmonella typhimurium* TA100. These compounds are chemically distinct from TDA, and the paper provides no data on TDA or its metabolites. | 14551991 |\n| The toxicology paper on TDI and TDA (PMID 16337724) reports that TDI and TDA can act on ligand‑gated ion‑channel receptors and suggests possible neurotoxicity, but it does not present any bacterial toxicity data. | 16337724 |\n\n### Summary\n- **No bacterial toxicity data for TDA itself**: None of the supplied references report MIC, LC₅₀, growth‑curve, or other bactericidal/bacteriostatic measurements for 2,4‑ or 2,6‑TDA.  \n- **No bacterial toxicity data for TDA degradation intermediates**: The literature excerpts do not describe toxicity of any TDA‑derived intermediates (e.g., quinonediimines, dimers, trimers) toward bacteria.  \n- **Related bacterial assays**: Only unrelated bacterial genotoxicity assays are mentioned (PMID 16707328 for PDA analogues; PMID 14551991 for nitro‑aromatic compounds), which do not address TDA or its metabolites.  \n\n**Conclusion:** Within the provided context, there is no reported evidence of direct toxicity of TDA or its degradation intermediates to bacteria. The available studies focus on human biomonitoring, mammalian neurotoxicity, and genotoxicity of chemically distinct compounds.",
+      "sources": [
+        {
+          "pmid": "7979960",
+          "journal": "Archives of toxicology",
+          "year": "1994"
+        },
+        {
+          "pmid": "35177693",
+          "journal": "Scientific reports",
+          "year": "2022"
+        },
+        {
+          "pmid": "23172986",
+          "journal": "Human and ecological risk assessment : HERA",
+          "year": "2012"
+        },
+        {
+          "pmid": "7652749",
+          "journal": "Toxicology and industrial health",
+          "year": "1995"
+        },
+        {
+          "pmid": "15534959",
+          "journal": "Scandinavian journal of work, environment & health",
+          "year": "2004"
+        },
+        {
+          "pmid": "39893984",
+          "journal": "Journal of hazardous materials",
+          "year": "2025"
+        },
+        {
+          "pmid": "23507364",
+          "journal": "Journal of hazardous materials",
+          "year": "2013"
+        },
+        {
+          "pmid": "9260112",
+          "journal": "Journal of biomedical materials research",
+          "year": "1997"
+        },
+        {
+          "pmid": "35386221",
+          "journal": "Computational toxicology (Amsterdam, Netherlands)",
+          "year": "2022"
+        },
+        {
+          "pmid": "8777457",
+          "journal": "Occupational and environmental medicine",
+          "year": "1996"
+        },
+        {
+          "pmid": "31247438",
+          "journal": "The Science of the total environment",
+          "year": "2019"
+        },
+        {
+          "pmid": "20087806",
+          "journal": "Food additives & contaminants. Part A, Chemistry, analysis, control, exposure & risk assessment",
+          "year": "2010"
+        },
+        {
+          "pmid": "11783783",
+          "journal": "Analytical sciences : the international journal of the Japan Society for Analytical Chemistry",
+          "year": "2001"
+        },
+        {
+          "pmid": "9134763",
+          "journal": "Journal of industrial microbiology & biotechnology",
+          "year": "1997"
+        },
+        {
+          "pmid": "36518451",
+          "journal": "Toxicology reports",
+          "year": "2022"
+        },
+        {
+          "pmid": "32292389",
+          "journal": "Frontiers in microbiology",
+          "year": "2020"
+        },
+        {
+          "pmid": "1848348",
+          "journal": "MMWR. Morbidity and mortality weekly report",
+          "year": "1991"
+        },
+        {
+          "pmid": "15918038",
+          "journal": "International archives of occupational and environmental health",
+          "year": "2005"
+        },
+        {
+          "pmid": "32277289",
+          "journal": "Environmental monitoring and assessment",
+          "year": "2020"
+        },
+        {
+          "pmid": "12495595",
+          "journal": "Applied occupational and environmental hygiene",
+          "year": "2002"
+        },
+        {
+          "pmid": "1660449",
+          "journal": "International archives of occupational and environmental health",
+          "year": "1991"
+        },
+        {
+          "pmid": "9096289",
+          "journal": "Toxicology letters",
+          "year": "1997"
+        },
+        {
+          "pmid": "27591586",
+          "journal": "Talanta",
+          "year": "2016"
+        },
+        {
+          "pmid": "8280642",
+          "journal": "British journal of industrial medicine",
+          "year": "1993"
+        },
+        {
+          "pmid": "11478630",
+          "journal": "The Analyst",
+          "year": "2001"
+        },
+        {
+          "pmid": "16707328",
+          "journal": "Drug and chemical toxicology",
+          "year": "2006"
+        },
+        {
+          "pmid": "16337724",
+          "journal": "Toxicology",
+          "year": "2006"
+        },
+        {
+          "pmid": "14551991",
+          "journal": "Environmental toxicology and chemistry",
+          "year": "2003"
+        }
+      ]
+    }
+  ]
+}
